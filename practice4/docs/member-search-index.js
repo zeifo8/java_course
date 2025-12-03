@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"MyClass","l":"MyClass()","url":"%3Cinit%3E()"},{"p":"<Unnamed>","c":"MyClass","l":"sum(int, int)","url":"sum(int,int)"}]
